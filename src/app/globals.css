@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-width: 100%;
+} 
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+/* main{
+  max-width: 1600px;
+} */
+
+@media (min-width: 1024px) {
+  main{
+    max-width: 1500px;
+  }
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  background-color: #fff;
+  margin: 0;
+  font: inherit;
+  color: currentColor;
+  width: 1.15em;
+  height: 1.15em;
+  border: 0.15em solid #40454b;
+  border-radius: 0.15em;
+  transform: translateY(-0.075em);
+  display: grid;
+  place-content: center;
+}
+
+input[type="checkbox"]::before {
+  content: "";
+  height: 0.65em;
+  width: 0.65em;
+  margin: auto;
+  transform: scale(0);
+  transition: 120ms transform ease-in-out;
+  box-shadow: inset 1em 1em #4b8ce0;
+}
+
+input[type="checkbox"]:checked::before {
+  transform: scale(1);
+}
+
+.u-container {
+  padding: 20px;
+}
+
+.u-background-layer{
+  @apply absolute top-0 left-0 min-h-screen right-0 justify-center items-center bg-slate-700/90 
+}
+
+.c-modal-container{
+  @apply h-screen flex justify-center items-center w-full
+}
+
+.c-modal-window{
+ @apply mx-auto w-120 bg-white rounded overflow-hidden border-0 z-10
+}
+
+.c-pdf-previewer-window{
+
+}
+
+.c-btn {
+  @apply flex justify-center items-center mb-1 font-semibold border rounded px-2 py-1  text-center cursor-pointer w-30;
+}
+
+.c-icon-btn {
+  @apply flex justify-center items-center mb-1 font-semibold border rounded px-2 py-1 text-center cursor-pointer w-9 h-8;
+}
+
+.c-disabled-btn {
+  @apply opacity-50 cursor-not-allowed bg-gray-500 border-gray-300 text-gray-500;
+}
+
+.c-primary-btn-colors {
+  @apply border-slate-400 bg-slate-400 hover:bg-slate-500 text-slate-800;
+}
+
+.c-create-btn-colors {
+  @apply border-green-600 bg-green-600 hover:bg-green-700 text-white;
+}
+
+.c-edit-btn-colors {
+  @apply border-blue-500 bg-blue-500 hover:bg-blue-600 text-white;
+}
+
+.c-delete-btn-colors {
+  @apply border-red-500 bg-red-500 hover:bg-red-600 text-white;
+}
+
+.c-toast-error-style {
+  @apply bg-red-600/95 text-white;
+}
+
+.c-toast-success-style {
+  @apply bg-green-700/95 text-white;
+}
+
+.c-toast-warning-style {
+  @apply bg-orange-500 text-white;
+}
+
+.c-toast-info-style {
+  @apply bg-blue-500 text-white;
+}
+
+.c-toast-default-style {
+  @apply bg-slate-700 text-white;
+}
+
+.c-new-tag {
+  @apply bg-linear-to-br from-green-300 from-20% via-green-400 via-50% to-green-500 to-90%  px-3 mr-2 rounded text-sm;
+}
+
+.f-input-container {
+  @apply mb-4 relative;
+}
+
+.f-input {
+  @apply w-full border border-gray-300 rounded px-3 py-2;
+}
+
+.f-label {
+  @apply block font-semibold absolute -top-[12px] left-2 bg-white text-gray-700 px-1;
+}
+
+.f-file-input-label {
+  @apply flex justify-center items-center gap-3 mb-1 font-semibold border border-blue-500 rounded p-2 bg-blue-500 text-white text-center cursor-pointer;
+}
+.f-preview-img-container {
+  @apply flex gap-4 items-center;
+}
+
+.f-img-validation-p {
+  @apply italic text-red-500 h-5 mt-1 w-full block;
+}

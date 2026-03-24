@@ -1,0 +1,11 @@
+.cardBg {
+  background: #ade07b;
+  background: radial-gradient(
+    circle,
+    rgba(173, 224, 123, 0.79) 0%,
+    rgba(143, 209, 96, 0.69) 27%,
+    rgba(146, 179, 96, 0.83) 52%,
+    rgba(132, 139, 72, 0.94) 76%,
+    rgb(122, 106, 61) 100%
+  );
+}
